@@ -1,0 +1,30 @@
+[package]
+name = "varenum-probe"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+description = "Test-only crate: uses every public item of smcstylus-varenum under the lint tables of the host applications."
+
+[dependencies]
+smcstylus-varenum = { path = ".." }
+
+# The `[workspace.lints]` tables of the host workspaces, copied verbatim and merged (the strictest level
+# wins): gridcraft, craft-libs, pdfcraft (cognitive_complexity, too_many_arguments, wildcard_imports = deny;
+# dbg_macro, todo = warn; unsafe_code = forbid) and vectorcraft (unwrap_used, expect_used, panic, todo,
+# unimplemented, unreachable = deny; unsafe_code = deny). `src/lib.rs` adds `#![deny(warnings)]`, the
+# module-level denies of craft-libs `pdf/src/cos/content.rs` and `clippy::indexing_slicing`.
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+cognitive_complexity = "deny"
+too_many_arguments = "deny"
+wildcard_imports = "deny"
+dbg_macro = "warn"
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+unreachable = "deny"

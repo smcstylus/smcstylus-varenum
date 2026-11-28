@@ -1,0 +1,26 @@
+smcstylus-varenum
+Copyright (c) 2026 Mihai Calin Simion (SMCstylus, https://smcstylus.com)
+
+The library (src/, derive/, tests/, probe/, fuzz/) is original work. The benchmark crate and its data contain
+material taken from the storytold Craft applications, which are licensed MIT OR Apache-2.0. It is used only
+to measure the library; nothing of the applications is built or linked.
+
+bench/src/replica/expr.rs
+  Replica of the formula tree of GridCraft (crates/formula/src/ast.rs, adjust.rs).
+  Source: https://github.com/storytold/gridcraft, commit ba59730 (2026-11-27). MIT OR Apache-2.0.
+
+fixtures/formulas-gridcraft.txt
+  Formula string literals extracted from the GridCraft test sources by tools/gridcraft_formulas.py.
+  Source: https://github.com/storytold/gridcraft, commit ba59730 (2026-11-27). MIT OR Apache-2.0.
+
+bench/src/replica/pdf.rs, bench/src/replica/small.rs
+  Replicas of the PDF content-stream types and serializer of craft-libs (pdf/src/cos/content.rs, object.rs,
+  writer.rs), and of the PostScript path segment (ps/src/read/gstate.rs) and the Affinity object-stream value
+  (affinity/src/stream.rs) of the same repository.
+  Source: https://github.com/storytold/craft-libs, commit 6bfe8e7 (2026-11-28). MIT OR Apache-2.0.
+
+fixtures/pdf/*.ops
+  Content-stream operators extracted from PDF test files of the storytold applications by tools/pdf_ops.py.
+  MIT OR Apache-2.0.
+
+The idea of enums sized per variant comes from the Goose language (https://github.com/aardappel/goose).

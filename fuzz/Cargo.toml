@@ -1,0 +1,29 @@
+# Coverage-guided fuzzing of decode totality (cargo-fuzz layout). Not a workspace member.
+#
+#   RUSTFLAGS="--cfg varenum_fuzz" cargo +nightly fuzz run decode -- -max_total_time=600
+#
+# The `varenum_fuzz` cfg enables the hidden hooks that wrap arbitrary bytes as a `Tree` or a `VarVec`.
+[package]
+name = "varenum-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+smcstylus-varenum = { path = ".." }
+
+[[bin]]
+name = "decode"
+path = "fuzz_targets/decode.rs"
+test = false
+doc = false
+bench = false
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(varenum_fuzz)", "cfg(fuzzing)"] }
+
+[workspace]

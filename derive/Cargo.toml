@@ -1,0 +1,18 @@
+[package]
+name = "smcstylus-varenum-derive"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Mihai Calin Simion <simion.mihai.calin@gmail.com>"]
+description = "Derive macros for smcstylus-varenum (`Pack`, `TreeNode`). Use them through the main crate."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/smcstylus/smcstylus-varenum"
+homepage = "https://smcstylus.com"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", default-features = false, features = ["derive", "parsing", "printing", "proc-macro"] }

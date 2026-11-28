@@ -1,0 +1,9 @@
+# origin: openssl-signed.pdf
+# licence: MIT OR Apache-2.0 (storytold test data)
+# streams: 1, skipped (other filters): 0
+# operators: 5
+0 2 k4254
+3 12 k5466 /4631 i14
+13 22 k5464 i20 i250
+23 45 k546a s5369676e6564206279204f70656e53534c
+46 48 k4554

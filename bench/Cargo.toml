@@ -1,0 +1,15 @@
+[package]
+name = "varenum-bench"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+description = "Benchmark of smcstylus-varenum on replicas of the storytold types. The only crate of this repository that contains `unsafe` (the counting allocator)."
+
+[[bin]]
+name = "bench"
+path = "src/main.rs"
+
+[dependencies]
+smcstylus-varenum = { path = ".." }
+smcstylus-anchorvec = { git = "https://github.com/smcstylus/smcstylus-anchorvec", tag = "v0.5.1" }

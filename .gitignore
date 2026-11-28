@@ -1,0 +1,12 @@
+target/
+Cargo.lock
+*.log
+.idea/
+.vscode/
+.DS_Store
+__pycache__/
+
+# cargo-fuzz working files
+fuzz/target/
+fuzz/corpus/
+fuzz/artifacts/
