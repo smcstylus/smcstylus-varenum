@@ -102,7 +102,7 @@ The crate is not on crates.io. Add it from Git:
 
 ```toml
 [dependencies]
-smcstylus-varenum = { git = "https://github.com/smcstylus/smcstylus-varenum", tag = "v1.0.0" }
+smcstylus-varenum = { git = "https://github.com/smcstylus/smcstylus-varenum", tag = "v1.0.1" }
 ```
 
 The crate is imported as `smcstylus_varenum`; the derive crate `smcstylus-varenum-derive` is pulled in by the
@@ -655,4 +655,4 @@ The benchmark crate depends on [`smcstylus-anchorvec`](https://github.com/smcsty
 
 MIT or Apache-2.0, at your option (the usual Rust dual licence). See [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE), and [NOTICE](NOTICE) for the parts that come from others.
 
-© Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
+© Mihai-Călin SIMION · smcstylus@gmail.com · [www.smcstylus.com](https://www.smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)

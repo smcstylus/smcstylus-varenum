@@ -1,7 +1,7 @@
 // smcstylus-varenum – replicas of the storytold types.
 //
-// @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
-// @copyright Copyright (c) 2026 Mihai Calin Simion
+// @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+// @copyright Copyright (c) 2026 Mihai-Călin SIMION
 // @license   MIT OR Apache-2.0, see the LICENSE-MIT and LICENSE-APACHE files
 // @link      https://github.com/smcstylus/smcstylus-varenum
 

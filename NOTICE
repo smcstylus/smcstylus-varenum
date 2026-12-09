@@ -1,5 +1,5 @@
 smcstylus-varenum
-Copyright (c) 2026 Mihai Calin Simion (SMCstylus, https://smcstylus.com)
+Copyright (c) 2026 Mihai-Călin SIMION (SMCstylus, https://www.smcstylus.com)
 
 The library (src/, derive/, tests/, probe/, fuzz/) is original work. The benchmark crate and its data contain
 material taken from the storytold Craft applications, which are licensed MIT OR Apache-2.0. It is used only

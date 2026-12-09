@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.1] - 2026-12-09
+
+### Changed
+
+- Author identity and contact details (name Mihai-Călin SIMION, smcstylus@gmail.com, www.smcstylus.com); single author.
+
 ## [1.0.0] - 2026-11-29
 
 First public release, under the MIT OR Apache-2.0 licence. Needs Rust 1.85 or later; no runtime dependencies.
